@@ -395,6 +395,18 @@ export default function App() {
             />
           )}
         </main>
+
+        {/* Footer */}
+        <footer className="border-t border-slate-800/80 bg-[#090D1A] px-4 py-4 sm:px-6 lg:px-8">
+          <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-1.5 text-center text-xs sm:flex-row sm:text-left">
+            <p className="text-slate-400">
+              SpendWise – Expense Tracker | Git Workflow Demonstration
+            </p>
+            <p className="text-slate-500 tabular-nums">
+              &copy; 2026
+            </p>
+          </div>
+        </footer>
       </div>
 
       {/* Edit & Delete Modals */}
